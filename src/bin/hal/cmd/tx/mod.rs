@@ -2,8 +2,8 @@ use clap;
 
 use cmd;
 
-mod create;
-mod decode;
+pub mod create;
+pub mod decode;
 
 pub fn subcommand<'a>() -> clap::App<'a, 'a> {
 	cmd::subcommand_group("tx", "manipulate transactions")
