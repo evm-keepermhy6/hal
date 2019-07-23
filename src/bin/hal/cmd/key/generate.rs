@@ -26,7 +26,7 @@ pub fn execute<'a>(matches: &clap::ArgMatches<'a>) {
 	};
 	let pubkey = privkey.public_key(&secp);
 
-	let info = hal::key::GeneratedKeyPair {
+	let info = hal::key::KeyInfo {
 		raw_private_key: (&secret_key[..]).into(),
 		wif_private_key: privkey,
 		public_key: pubkey,
